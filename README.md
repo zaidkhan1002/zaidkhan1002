@@ -127,6 +127,8 @@ A first-person survival game project with player movement, enemies, environmenta
 ![Contribution snake animation](https://raw.githubusercontent.com/zaidkhan1002/zaidkhan1002/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only)
 ![Contribution snake animation](https://raw.githubusercontent.com/zaidkhan1002/zaidkhan1002/output/github-contribution-grid-snake.svg#gh-light-mode-only)
 
+<sub>Generated automatically by the contribution-snake GitHub Actions workflow.</sub>
+
 </div>
 
 ## 🤝 Let's Connect
