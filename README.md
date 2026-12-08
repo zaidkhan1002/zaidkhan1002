@@ -1,129 +1,144 @@
 <div align="center">
 
-<img src="assets/profile-photo.jpg" width="150" alt="Mohd Zaid Khan" />
+<img src="assets/portfolio-hero.webp" alt="Mohd Zaid Khan — developer portfolio banner" width="100%" />
 
-# Mohd Zaid Khan
+<br/>
 
-### Full Stack Developer · Computer Science Student · AI/ML Enthusiast
-
-*“Code is not just written — it is crafted.”*
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=900&color=A78BFA&center=true&vCenter=true&width=800&lines=Full+Stack+Developer;UI%2FUX+Designer;AI%2FML+Enthusiast;Design+%C2%B7+Code+%C2%B7+Build+%C2%B7+Repeat" alt="Animated role heading" />
 
 [![GitHub](https://img.shields.io/badge/GitHub-zaidkhan1002-181717?style=for-the-badge&logo=github)](https://github.com/zaidkhan1002)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mohd_Zaid_Khan-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/mohdzaidkhan10/)
+[![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohdzaidkh@gmail.com)
 
 </div>
 
 ---
 
-## 👋 About Me
+## 👨‍💻 About Me
 
-I'm a **B.Tech Computer Science and Engineering student at Lovely Professional University (2027 batch)** who enjoys turning ideas into useful software. My interests span full-stack web development, problem solving, AI/ML, and thoughtful user-interface design.
+I'm a Computer Science and Engineering student at **Lovely Professional University**, focused on building useful digital products through full-stack development, thoughtful UI/UX, and practical AI/ML.
 
-- Building web applications with the **MERN stack** and other web technologies
-- Interested in backend engineering, REST APIs, databases, and scalable application structure
-- Exploring practical AI/ML applications and machine-learning workflows
-- Enjoying UI/UX work: clear layouts, responsive interfaces, useful dashboards, and consistent components
-- Practising data structures and algorithms in C++
+- 🎓 B.Tech in Computer Science & Engineering — LPU, 2027 batch
+- 💻 Interested in Full Stack, Frontend, and Backend Engineering
+- 🎨 Enjoy designing clear, responsive, accessible user experiences
+- 🤖 Exploring Machine Learning, NLP, and AI-enabled applications
+- 🧠 Practising Data Structures & Algorithms and continuously learning
 
-## 🧰 Technologies
+## 🧰 Tech Stack
 
 **Languages**
 
-![C](https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white)
-![C++](https://img.shields.io/badge/C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+<p>
+  <img src="https://skillicons.dev/icons?i=c,cpp,java,python,js,php&theme=dark" alt="C, C++, Java, Python, JavaScript and PHP" />
+</p>
 
-**Frontend**
+**Frontend & UI/UX**
 
-![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
-![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![jQuery](https://img.shields.io/badge/jQuery-0769AD?style=flat-square&logo=jquery&logoColor=white)
+<p>
+  <img src="https://skillicons.dev/icons?i=html,css,react,tailwind,figma&theme=dark" alt="HTML, CSS, React, Tailwind CSS and Figma" />
+</p>
 
 **Backend & Frameworks**
 
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
-![Django](https://img.shields.io/badge/Django-092E20?style=flat-square&logo=django&logoColor=white)
-![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+<p>
+  <img src="https://skillicons.dev/icons?i=nodejs,express,django,laravel&theme=dark" alt="Node.js, Express, Django and Laravel" />
+</p>
 
-**Databases & Tools**
+**Databases, Development Tools**
 
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
-![Oracle](https://img.shields.io/badge/Oracle-F80000?style=flat-square&logo=oracle&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+<p>
+  <img src="https://skillicons.dev/icons?i=mongodb,mysql,git,github,postman,vscode&theme=dark" alt="MongoDB, MySQL, Git, GitHub, Postman and VS Code" />
+</p>
 
-**AI & Machine Learning**
+**AI / ML**
 
-![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
-![Pandas](https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white)
-![NumPy](https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
+<p>
+  <img src="https://img.shields.io/badge/Scikit--learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
+  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white" alt="Streamlit" />
+</p>
 
-## 🚀 Projects
+## 🎨 UI/UX Design & Product Experience
 
-### AURA — Integrated Civic Response & Resource Coordination
-**Capstone concept · In development**
+I enjoy working at the intersection of engineering and design — making interfaces visually consistent, intuitive, and practical to use.
 
-A proposed platform connecting citizen reports, field teams, civic services, and emergency resources. The architecture focuses on validating incoming reports, prioritising incidents, coordinating resources, and providing map-based operational visibility, with attention to low-connectivity conditions.
+| Area | What I focus on |
+|---|---|
+| **User-centred design** | User needs, task flows, and problem framing |
+| **Information architecture** | Navigation, hierarchy, and content structure |
+| **Wireframing & prototyping** | Low- and high-fidelity screens and interaction flows |
+| **High-fidelity UI** | Typography, spacing, colour, layout, and visual hierarchy |
+| **Design systems** | Reusable components, tokens, and consistent patterns |
+| **Responsive design** | Mobile-first and adaptive layouts |
+| **Accessibility** | Semantic UI, keyboard support, focus states, and WCAG-aware practices |
+| **Dashboard design** | Data tables, filters, status indicators, and clear data presentation |
 
-### Fake News Detection System
-**Python · Scikit-learn · TF-IDF · Passive-Aggressive Classifier · Streamlit**
+**Design tools & practices:** Figma · Design Tokens · Component-based UI · Responsive Design · Accessibility
 
-A machine-learning project that classifies news articles as real or fake. The workflow uses text preprocessing and TF-IDF features with a Passive-Aggressive classifier. The accuracy reported during development was approximately **99.3%** on the project's evaluation split.
+## 🚀 Featured Projects
 
-### ChaloSeekhein — Rural Education Enhancement System
-**PHP · MySQL · HTML · Tailwind CSS · JavaScript · jQuery · AJAX**
+### 🛰️ AURA — Integrated Civic Response & Resource Coordination
+**Capstone project · In development**
 
-A web-based learning platform concept designed to support rural education through learning resources and student-focused workflows.
+A proposed platform that connects citizen reports, field teams, civic services, and emergency resources. The design focuses on report validation, incident prioritisation, resource coordination, map-based visibility, and resilience in low-connectivity areas.
 
-### Tourist Guide Platform
+### 🤖 Fake News Detection System
+**Python · Scikit-learn · NLP · TF-IDF · Streamlit**
+
+A machine-learning application that classifies news articles as genuine or misleading. It uses text preprocessing, TF-IDF feature extraction, and a Passive-Aggressive classifier. Development evaluation reported approximately **99.3% accuracy** on the project's test split.
+
+### 🌍 Tourist Guide Platform
 **MongoDB · Express.js · React.js · Node.js**
 
-A MERN-stack travel platform designed around destination discovery, tour bookings, guide profiles, and reviews.
+A MERN-stack travel platform concept for destination discovery, tour booking, guide profiles, availability validation, and user reviews.
 
-### Crop & Weather Recommendation System
-**React.js · Node.js · Express.js · MongoDB**
+### 📚 ChaloSeekhein — Rural Education Enhancement System
+**PHP · MySQL · HTML · CSS · JavaScript · AJAX**
 
-A web application project exploring crop recommendations using agricultural and weather-related inputs.
+A digital learning portal concept for rural education, with role-based workflows for administrators, instructors, and learners, alongside assignments, quizzes, and attendance features.
 
-## 🎨 UI/UX Interests
+### 🧟 Zombie Survival FPS
+**Unity · C# · Unity 6 URP**
 
-I care about the experience around the code as much as the implementation. Areas I enjoy exploring include:
+A first-person survival game project with player movement, enemies, environmental design, UI, and survival gameplay systems.
 
-- User flows, information hierarchy, and clear navigation
-- Wireframes, interface structure, and reusable UI components
-- Responsive layouts for desktop and mobile
-- Dashboard design, data tables, filters, and status indicators
-- Readability, consistency, and accessible interaction patterns
+## 📜 Certifications
 
-## 🎓 Education
+- **AI & ML for Real-World Problem Solving** — Lovely Professional University
+- **Cloud Computing** — NPTEL
+- **ByteBash Coding Hackathon**
 
-**Lovely Professional University**  
-B.Tech — Computer Science and Engineering · 2027 batch
-
-## 📈 GitHub Stats
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<img height="165" src="https://github-readme-stats.vercel.app/api?username=zaidkhan1002&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub statistics" />
-<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zaidkhan1002&layout=compact&theme=tokyonight&hide_border=true" alt="Most used languages" />
+<img height="165" src="https://github-readme-stats.vercel.app/api?username=zaidkhan1002&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics" />
+<img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=zaidkhan1002&layout=compact&theme=tokyonight&hide_border=true" alt="Top programming languages" />
 
 <img src="https://streak-stats.demolab.com?user=zaidkhan1002&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" />
 
 </div>
 
----
+## 🐍 Contribution Activity
 
 <div align="center">
 
-**Thanks for visiting!**  
-*Design · Develop · Learn · Repeat*
+![Contribution snake animation](https://raw.githubusercontent.com/zaidkhan1002/zaidkhan1002/output/github-contribution-grid-snake-dark.svg#gh-dark-mode-only)
+![Contribution snake animation](https://raw.githubusercontent.com/zaidkhan1002/zaidkhan1002/output/github-contribution-grid-snake.svg#gh-light-mode-only)
+
+</div>
+
+## 🤝 Let's Connect
+
+I'm always happy to connect with developers, designers, and teams working on useful products and interesting technical challenges.
+
+<div align="center">
+
+[![GitHub](https://img.shields.io/badge/GitHub-zaidkhan1002-181717?style=for-the-badge&logo=github)](https://github.com/zaidkhan1002)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Mohd_Zaid_Khan-0A66C2?style=for-the-badge&logo=linkedin)](https://www.linkedin.com/in/mohdzaidkhan10/)
+[![Email](https://img.shields.io/badge/Email-mohdzaidkh%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:mohdzaidkh@gmail.com)
+
+**Design · Code · Build · Repeat** ✨
 
 </div>
