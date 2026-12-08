@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/profile-banner.png" width="100%" alt="Mohd Zaid Khan — Full Stack Developer, UI/UX Designer and AI/ML Enthusiast" />
+<img src="assets/profile-banner.webp" width="100%" alt="Mohd Zaid Khan — Full Stack Developer, UI/UX Designer and AI/ML Enthusiast" />
 
 # Hey there! 👋 I'm Mohd Zaid Khan
 
